@@ -1,0 +1,830 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 7 >>
+endobj
+7 0 obj
+<< /Length 10177 >>
+stream
+q
+1.20 w
+0.940 0.990 0.980 rg
+0.030 0.570 0.700 RG
+46.00 682.89 503.28 117.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 12.20 Tf 60.00 779.89 Td (PENJELASAN CHALLENGE PRAKTIKUM 11 - REST API \(DIO PACKAGE\)) Tj ET Q
+q
+0.80 w
+0.600 0.900 0.880 rg
+60.00 773.29 475.28 0.60 re f
+Q
+q 0.200 0.250 0.330 rg BT /F2 9.50 Tf 60.00 759.89 Td (Universitas) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.50 Tf 161.00 759.89 Td (: Universitas Logistik dan Bisnis Internasional \(ULBI\)) Tj ET Q
+q 0.200 0.250 0.330 rg BT /F2 9.50 Tf 60.00 746.89 Td (Program Studi) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.50 Tf 161.00 746.89 Td (: D4 Teknik Informatika) Tj ET Q
+q 0.200 0.250 0.330 rg BT /F2 9.50 Tf 60.00 733.89 Td (Mata Kuliah) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.50 Tf 161.00 733.89 Td (: Pemrograman IV \(Pemrograman Mobile\)) Tj ET Q
+q 0.200 0.250 0.330 rg BT /F2 9.50 Tf 60.00 720.89 Td (Nama) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.50 Tf 161.00 720.89 Td (: Alif Satria Raghib) Tj ET Q
+q 0.200 0.250 0.330 rg BT /F2 9.50 Tf 60.00 707.89 Td (NPM) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.50 Tf 161.00 707.89 Td (: 714240005) Tj ET Q
+q 0.200 0.250 0.330 rg BT /F2 9.50 Tf 60.00 694.89 Td (Project) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.50 Tf 161.00 694.89 Td (: p11_dio_714240005) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 661.09 Td (Laporan ini menguraikan perubahan dan penambahan kode yang diterapkan untuk menyelesaikan seluruh poin) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 646.88 Td (Challenge \(Tugas\) pada Praktikum Pertemuan 11 \(REST API menggunakan package Dio\). Tiga fokus utama yang) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 632.67 Td (diselesaikan meliputi: \(1\) penghapusan kartu biru hasil POST saat tombol Reset ditekan agar kembali menampilkan) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 618.46 Td (teks 'no data', \(2\) pembuatan model serta kartu UI berwarna oranye saat melakukan operasi PUT, dan \(3\)) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 604.25 Td (penghapusan kartu hasil update \(PUT\) melalui tombol Reset.) Tj ET Q
+q
+0.80 w
+0.030 0.570 0.700 rg
+46.00 570.84 3.50 16.00 re f
+Q
+q 0.050 0.450 0.560 rg BT /F2 11.50 Tf 56.00 574.34 Td (1. Daftar File yang Diubah dan Ditambahkan) Tj ET Q
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+46.00 542.84 146.00 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 52.00 550.34 Td (Nama File) Tj ET Q
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+192.00 542.84 76.00 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 198.00 550.34 Td (Status) Tj ET Q
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+268.00 542.84 281.28 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 274.00 550.34 Td (Ringkasan Perubahan / Peran File) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+46.00 494.04 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 527.94 Td (lib/user.dart) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+192.00 494.04 76.00 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 198.00 527.24 Td (Diubah) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+268.00 494.04 281.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 527.24 Td (Menambahkan class model UserUpdate untuk menampung) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 514.64 Td (payload request dan memetakan response JSON dari operasi) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 502.04 Td (HTTP PUT.) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+46.00 445.24 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 479.14 Td (lib/user_update_card.dart) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+192.00 445.24 76.00 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 198.00 478.44 Td (File Baru) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+268.00 445.24 281.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 478.44 Td (Membuat StatelessWidget kartu berwarna oranye) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 465.84 Td (\(UserUpdateCard\) yang menampilkan Name, Job, dan Updated) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 453.24 Td (At.) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+46.00 409.04 146.00 36.20 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 430.34 Td (lib/data_service.dart) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+192.00 409.04 76.00 36.20 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 198.00 429.64 Td (Diubah) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+268.00 409.04 281.28 36.20 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 429.64 Td (Memperbarui method putUser\(\) agar menerima objek UserUpdate) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 417.04 Td (dan mengembalikan objek UserUpdate? hasil konversi JSON.) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+46.00 360.24 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 394.14 Td (lib/home_page.dart) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+192.00 360.24 76.00 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 198.00 393.44 Td (Diubah) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+268.00 360.24 281.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 393.44 Td (Menambahkan variabel state usUpdate, memperbarui event) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 380.84 Td (onPressed tombol PUT, POST, dan Reset, serta memperbarui) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 274.00 368.24 Td (method hasilCard\(\).) Tj ET Q
+q
+0.80 w
+0.030 0.570 0.700 rg
+46.00 329.24 3.50 16.00 re f
+Q
+q 0.050 0.450 0.560 rg BT /F2 11.50 Tf 56.00 332.74 Td (2. Class, Method, dan Variabel Baru Beserta Fungsinya) Tj ET Q
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+46.00 301.24 136.00 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 52.00 308.74 Td (Komponen Baru) Tj ET Q
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+182.00 301.24 146.00 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 188.00 308.74 Td (Lokasi) Tj ET Q
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+328.00 301.24 221.28 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 334.00 308.74 Td (Fungsi Masing-Masing) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+46.00 252.44 136.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 286.34 Td (class UserUpdate) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+182.00 252.44 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 188.00 286.34 Td (lib/user.dart) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+328.00 252.44 221.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 285.64 Td (Model data untuk merepresentasikan hasil operasi) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 273.04 Td (PUT dengan properti name \(String\), job \(String\),) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 260.44 Td (dan updatedAt \(String?\).) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+46.00 203.64 136.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 237.54 Td (UserUpdate.toMap\(\)) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+182.00 203.64 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 188.00 237.54 Td (lib/user.dart) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+328.00 203.64 221.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 236.84 Td (Mengonversi properti name dan job menjadi) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 224.24 Td (Map<String, dynamic> sebagai body request JSON) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 211.64 Td (saat memanggil dio.put\(\).) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+46.00 154.84 136.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 188.74 Td (UserUpdate.fromJson\(\)) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+182.00 154.84 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 188.00 188.74 Td (lib/user.dart) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+328.00 154.84 221.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 188.04 Td (Factory constructor yang membaca response) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 175.44 Td (JSON dari ReqRes dan memformat waktu update) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 162.84 Td (sesuai zona waktu Asia/Jakarta.) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+46.00 106.04 136.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 139.94 Td (UserUpdate.toString\(\)) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+182.00 106.04 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 188.00 139.94 Td (lib/user.dart) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+328.00 106.04 221.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 139.24 Td (Menimpa method bawaan Object agar) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 126.64 Td (menghasilkan string 'User={name=..., job=...,) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 114.04 Td (updatedAt=...}' untuk teks Result.) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+46.00 57.24 136.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 91.14 Td (class UserUpdateCard) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+182.00 57.24 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 188.00 91.14 Td (lib/user_update_card.dart) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+328.00 57.24 221.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 90.44 Td (Widget kartu berwarna oranye muda) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 77.84 Td (\(Colors.orange[200]\) untuk menampilkan hasil) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 65.24 Td (pembaruan data pengguna di bagian bawah layar.) Tj ET Q
+q 0.80 0.84 0.88 RG 0.5 w 46.00 36.00 m 549.28 36.00 l S 0.42 0.47 0.53 rg BT /F1 8.20 Tf 46.00 26.00 Td (Penjelasan Challenge Praktikum 11 - Alif Satria Raghib \(714240005\)) Tj ET BT /F1 8.20 Tf 486.85 26.00 Td (Halaman 1 dari 7) Tj ET Q
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5188 >>
+stream
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+46.00 777.89 136.00 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 52.00 785.39 Td (Komponen Baru) Tj ET Q
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+182.00 777.89 146.00 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 188.00 785.39 Td (Lokasi) Tj ET Q
+q
+0.70 w
+0.880 0.950 0.990 rg
+0.750 0.820 0.880 RG
+328.00 777.89 221.28 22.00 re B
+Q
+q 0.060 0.090 0.160 rg BT /F2 9.30 Tf 334.00 785.39 Td (Fungsi Masing-Masing) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+46.00 729.09 136.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 762.99 Td (UserUpdate? usUpdate) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+182.00 729.09 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 188.00 762.99 Td (lib/home_page.dart) Tj ET Q
+q
+0.60 w
+0.970 0.980 0.990 rg
+0.780 0.830 0.890 RG
+328.00 729.09 221.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 762.29 Td (Variabel state nullable pada _HomePageState) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 749.69 Td (untuk menyimpan objek hasil PUT terakhir \(bernilai) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 737.09 Td (awal null\).) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+46.00 680.29 136.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 52.00 714.19 Td (final putModel) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+182.00 680.29 146.00 48.80 re B
+Q
+q 0.060 0.300 0.450 rg BT /F4 8.40 Tf 188.00 714.19 Td (lib/home_page.dart) Tj ET Q
+q
+0.60 w
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG
+328.00 680.29 221.28 48.80 re B
+Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 713.49 Td (Objek UserUpdate lokal yang merangkum input) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 700.89 Td (_nameCtl.text dan _jobCtl.text sebelum dikirim ke) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.10 Tf 334.00 688.29 Td (_dataService.putUser\(\).) Tj ET Q
+q
+0.80 w
+0.030 0.570 0.700 rg
+46.00 649.29 3.50 16.00 re f
+Q
+q 0.050 0.450 0.560 rg BT /F2 11.50 Tf 56.00 652.79 Td (3. Perubahan pada Method yang Sudah Ada) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 633.69 Td (1.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 633.69 Td (Method putUser\(\) di lib/data_service.dart:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 251.37 633.69 Td ( Diubah dari Future<dynamic> putUser\(String idUser, String name,) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 619.77 Td (String job\) yang mengembalikan Map mentah menjadi Future<UserUpdate?> putUser\(String idUser, UserUpdate) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 605.85 Td (user\). Method ini mengirim user.toMap\(\) dan mengembalikan UserUpdate.fromJson\(response.data\) saat status) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 591.93 Td (code bernilai 200.) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 573.51 Td (2.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 573.51 Td (Event onPressed tombol PUT di lib/home_page.dart:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 301.52 573.51 Td ( Diubah agar membuat objek UserUpdate terlebih dahulu,) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 559.59 Td (memanggil _dataService.putUser\('3', putModel\), lalu di dalam setState\(\) memperbarui _result = res.toString\(\),) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 545.67 Td (mengisi usUpdate = res, serta mengatur usCreate = null agar kartu lama tergantikan.) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 527.25 Td (3.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 527.25 Td (Event onPressed tombol POST di lib/home_page.dart:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 308.46 527.25 Td ( Ditambahkan usUpdate = null di dalam setState\(\) supaya) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 513.33 Td (ketika pengguna menjalankan POST sesudah PUT, kartu oranye hasil PUT otomatis digantikan oleh kartu biru) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 499.41 Td (hasil POST.) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 480.99 Td (4.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 480.99 Td (Event onPressed tombol Reset di lib/home_page.dart:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 308.46 480.99 Td ( Ditambahkan instruksi usCreate = null dan usUpdate = null) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 467.07 Td (di dalam setState\(\) untuk menghapus kartu hasil POST maupun kartu hasil PUT dari layar.) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 448.65 Td (5.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 448.65 Td (Method hasilCard\(\) di lib/home_page.dart:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 254.03 448.65 Td ( Ditambahkan cabang kondisi else if \(usUpdate != null\) yang merender) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 434.73 Td (widget UserUpdateCard\(usrUpdate: usUpdate!\) sebelum cabang else Text\('no data'\).) Tj ET Q
+q 0.80 0.84 0.88 RG 0.5 w 46.00 36.00 m 549.28 36.00 l S 0.42 0.47 0.53 rg BT /F1 8.20 Tf 46.00 26.00 Td (Penjelasan Challenge Praktikum 11 - Alif Satria Raghib \(714240005\)) Tj ET BT /F1 8.20 Tf 486.85 26.00 Td (Halaman 2 dari 7) Tj ET Q
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4248 >>
+stream
+q
+0.80 w
+0.030 0.570 0.700 rg
+46.00 777.89 3.50 16.00 re f
+Q
+q 0.050 0.450 0.560 rg BT /F2 11.50 Tf 56.00 781.39 Td (4. Potongan Kode Perubahan dan Penjelasan Cara Kerjanya) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 10.20 Tf 46.00 756.89 Td (4.1 Class UserUpdate pada lib/user.dart) Tj ET Q
+q
+0.80 w
+0.070 0.100 0.170 rg
+0.200 0.260 0.340 RG
+46.00 395.69 503.28 355.20 re B
+Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 734.89 Td (class UserUpdate {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 724.29 Td (  String name;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 713.69 Td (  String job;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 703.09 Td (  String? updatedAt;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 692.49 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 681.89 Td (  UserUpdate\({) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 671.29 Td (    required this.name,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 660.69 Td (    required this.job,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 650.09 Td (    this.updatedAt,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 639.49 Td (  }\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 628.89 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 618.29 Td (  Map<String, dynamic> toMap\(\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 607.69 Td (    return {'name': name, 'job': job};) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 597.09 Td (  }) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 586.49 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 575.89 Td (  factory UserUpdate.fromJson\(Map<String, dynamic> data\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 565.29 Td (    tz.initializeTimeZones\(\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 554.69 Td (    final jakartaTimeZone = tz.getLocation\('Asia/Jakarta'\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 544.09 Td (    final nowInJakarta = tz.TZDateTime.now\(jakartaTimeZone\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 533.49 Td (    final result = DateFormat.yMd\(\).add_jm\(\).format\(nowInJakarta\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 522.89 Td (    return UserUpdate\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 512.29 Td (      name: data['name'],) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 501.69 Td (      job: data['job'],) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 491.09 Td (      updatedAt: result,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 480.49 Td (    \);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 469.89 Td (  }) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 459.29 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 448.69 Td (  @override) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 438.09 Td (  String toString\(\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 427.49 Td (    return 'User={name=$name, job=$job, updatedAt=$updatedAt}';) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 416.89 Td (  }) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 406.29 Td (}) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 378.89 Td (Cara kerja: Endpoint PUT /users/3 pada ReqRes mengembalikan field name, job, dan updatedAt tanpa id. Method) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 364.68 Td (toMap\(\) menyiapkan data input menjadi Map JSON untuk dikirim ke server. Saat respons diterima,) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 350.47 Td (UserUpdate.fromJson\(\) menginisialisasi data zona waktu, mengambil waktu terkini zona Asia/Jakarta, dan) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 336.26 Td (memformatnya menggunakan DateFormat.yMd\(\).add_jm\(\). Selanjutnya override toString\(\) memastikan) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 322.05 Td (pemanggilan res.toString\(\) menghasilkan teks 'User={name=..., job=..., updatedAt=...}' pada bagian Result.) Tj ET Q
+q 0.80 0.84 0.88 RG 0.5 w 46.00 36.00 m 549.28 36.00 l S 0.42 0.47 0.53 rg BT /F1 8.20 Tf 46.00 26.00 Td (Penjelasan Challenge Praktikum 11 - Alif Satria Raghib \(714240005\)) Tj ET BT /F1 8.20 Tf 486.85 26.00 Td (Halaman 3 dari 7) Tj ET Q
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 6192 >>
+stream
+q 0.060 0.090 0.160 rg BT /F2 10.20 Tf 46.00 784.89 Td (4.2 Widget Baru UserUpdateCard pada lib/user_update_card.dart) Tj ET Q
+q
+0.80 w
+0.070 0.100 0.170 rg
+0.200 0.260 0.340 RG
+46.00 179.89 503.28 599.00 re B
+Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 762.89 Td (import 'package:flutter/material.dart';) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 752.29 Td (import 'user.dart';) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 741.69 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 731.09 Td (class UserUpdateCard extends StatelessWidget {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 720.49 Td (  final UserUpdate usrUpdate;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 709.89 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 699.29 Td (  const UserUpdateCard\({super.key, required this.usrUpdate}\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 688.69 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 678.09 Td (  @override) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 667.49 Td (  Widget build\(BuildContext context\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 656.89 Td (    return Container\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 646.29 Td (      padding: const EdgeInsets.all\(15\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 635.69 Td (      width: 400,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 625.09 Td (      decoration: BoxDecoration\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 614.49 Td (          borderRadius: BorderRadius.circular\(8\), color: Colors.orange[200]\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 603.89 Td (      child: Column\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 593.29 Td (        children: [) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 582.69 Td (          Row\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 572.09 Td (            crossAxisAlignment: CrossAxisAlignment.start,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 561.49 Td (            children: [) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 550.89 Td (              const SizedBox\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 540.29 Td (                width: 80,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 529.69 Td (                child: Text\('Name',) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 519.09 Td (                    style: TextStyle\(fontWeight: FontWeight.bold\)\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 508.49 Td (              \),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 497.89 Td (              SizedBox\(width: 220, child: Text\(': ${usrUpdate.name}'\)\)) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 487.29 Td (            ],) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 476.69 Td (          \),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 466.09 Td (          Row\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 455.49 Td (            crossAxisAlignment: CrossAxisAlignment.start,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 444.89 Td (            children: [) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 434.29 Td (              const SizedBox\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 423.69 Td (                width: 80,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 413.09 Td (                child: Text\('Job',) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 402.49 Td (                    style: TextStyle\(fontWeight: FontWeight.bold\)\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 391.89 Td (              \),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 381.29 Td (              SizedBox\(width: 220, child: Text\(': ${usrUpdate.job}'\)\)) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 370.69 Td (            ],) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 360.09 Td (          \),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 349.49 Td (          Row\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 338.89 Td (            crossAxisAlignment: CrossAxisAlignment.start,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 328.29 Td (            children: [) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 317.69 Td (              const SizedBox\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 307.09 Td (                width: 80,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 296.49 Td (                child: Text\('Updated At',) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 285.89 Td (                    style: TextStyle\(fontWeight: FontWeight.bold\)\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 275.29 Td (              \),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 264.69 Td (              SizedBox\(width: 220, child: Text\(': ${usrUpdate.updatedAt}'\)\)) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 254.09 Td (            ],) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 243.49 Td (          \),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 232.89 Td (        ],) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 222.29 Td (      \),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 211.69 Td (    \);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 201.09 Td (  }) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 190.49 Td (}) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 163.09 Td (Cara kerja: Widget StatelessWidget ini menerima objek usrUpdate melalui constructor dan merendernya di dalam) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 148.88 Td (Container berwarna Colors.orange[200] dengan sudut melengkung 8 piksel. Di dalamnya disusun Column dengan) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 134.67 Td (tiga Row horizontal untuk menampilkan pasangan label tebal \(Name, Job, Updated At\) dan nilainya secara sejajar.) Tj ET Q
+q 0.80 0.84 0.88 RG 0.5 w 46.00 36.00 m 549.28 36.00 l S 0.42 0.47 0.53 rg BT /F1 8.20 Tf 46.00 26.00 Td (Penjelasan Challenge Praktikum 11 - Alif Satria Raghib \(714240005\)) Tj ET BT /F1 8.20 Tf 486.85 26.00 Td (Halaman 4 dari 7) Tj ET Q
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 4735 >>
+stream
+q
+0.80 w
+0.510 0.830 0.980 rg
+0.300 0.680 0.880 RG
+46.00 725.89 244.64 74.00 re B
+Q
+q 0.080 0.220 0.350 rg BT /F3 8.00 Tf 56.00 786.89 Td (Kartu POST - UserCard \(Colors.lightBlue[200]\)) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 8.70 Tf 56.00 773.89 Td (ID) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 8.70 Tf 114.00 773.89 Td (: 804) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 8.70 Tf 56.00 761.89 Td (Name) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 8.70 Tf 114.00 761.89 Td (: Leroy Sancho) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 8.70 Tf 56.00 749.89 Td (Job) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 8.70 Tf 114.00 749.89 Td (: Penguasa Bumi) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 8.70 Tf 56.00 737.89 Td (Created At) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 8.70 Tf 114.00 737.89 Td (: 1/8/2025 12:34 AM) Tj ET Q
+q
+0.80 w
+1.000 0.800 0.500 rg
+0.900 0.620 0.250 RG
+304.64 725.89 244.64 74.00 re B
+Q
+q 0.380 0.180 0.040 rg BT /F3 8.00 Tf 314.64 786.89 Td (Kartu PUT - UserUpdateCard \(Colors.orange[200]\)) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 8.70 Tf 314.64 771.89 Td (Name) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 8.70 Tf 372.64 771.89 Td (: Jarjit Ahay) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 8.70 Tf 314.64 758.89 Td (Job) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 8.70 Tf 372.64 758.89 Td (: Pelajar) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 8.70 Tf 314.64 745.89 Td (Updated At) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F1 8.70 Tf 372.64 745.89 Td (: 1/8/2025 12:36 AM) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 10.20 Tf 46.00 700.89 Td (4.3 Perubahan Method putUser\(\) pada lib/data_service.dart) Tj ET Q
+q
+0.80 w
+0.070 0.100 0.170 rg
+0.200 0.260 0.340 RG
+46.00 424.49 503.28 270.40 re B
+Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 678.89 Td (Future<UserUpdate?> putUser\(String idUser, UserUpdate user\) async {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 668.29 Td (  try {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 657.69 Td (    final response = await dio.put\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 647.09 Td (      '/users/$idUser',) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 636.49 Td (      data: user.toMap\(\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 625.89 Td (    \);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 615.29 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 604.69 Td (    debugPrint\('STATUS: ${response.statusCode}'\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 594.09 Td (    debugPrint\('DATA  : ${response.data}'\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 583.49 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 572.89 Td (    if \(response.statusCode == 200\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 562.29 Td (      return UserUpdate.fromJson\(response.data\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 551.69 Td (    }) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 541.09 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 530.49 Td (    return null;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 519.89 Td (  } on DioException catch \(e\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 509.29 Td (    debugPrint\('DIO ERROR STATUS: ${e.response?.statusCode}'\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 498.69 Td (    debugPrint\('DIO ERROR DATA  : ${e.response?.data}'\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 488.09 Td (    return null;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 477.49 Td (  } catch \(e\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 466.89 Td (    debugPrint\('ERROR: $e'\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 456.29 Td (    return null;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 445.69 Td (  }) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 435.09 Td (}) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 407.69 Td (Cara kerja: Method ini mengirim permintaan HTTP PUT secara asynchronous ke endpoint '/users/$idUser') Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 393.48 Td (membawa payload dari user.toMap\(\). Ketika server membalas dengan status 200 \(OK\), JSON pada response.data) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 379.27 Td (dikonversi menjadi objek UserUpdate melalui UserUpdate.fromJson\(\) lalu dikembalikan ke pemanggil. Jika terjadi) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 365.06 Td (DioException atau error lain, fungsi menampilkan log ke konsol dan mengembalikan null.) Tj ET Q
+q 0.80 0.84 0.88 RG 0.5 w 46.00 36.00 m 549.28 36.00 l S 0.42 0.47 0.53 rg BT /F1 8.20 Tf 46.00 26.00 Td (Penjelasan Challenge Praktikum 11 - Alif Satria Raghib \(714240005\)) Tj ET BT /F1 8.20 Tf 486.85 26.00 Td (Halaman 5 dari 7) Tj ET Q
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 6358 >>
+stream
+q 0.060 0.090 0.160 rg BT /F2 10.20 Tf 46.00 784.89 Td (4.4a Deklarasi State dan Tombol PUT pada lib/home_page.dart) Tj ET Q
+q
+0.80 w
+0.070 0.100 0.170 rg
+0.200 0.260 0.340 RG
+46.00 476.69 503.28 302.20 re B
+Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 762.89 Td (UserCreate? usCreate;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 752.29 Td (UserUpdate? usUpdate;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 741.69 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 731.09 Td (Expanded\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 720.49 Td (  child: ElevatedButton\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 709.89 Td (    onPressed: \(\) async {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 699.29 Td (      if \(_nameCtl.text.isEmpty || _jobCtl.text.isEmpty\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 688.69 Td (        displaySnackbar\('Semua field harus diisi'\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 678.09 Td (        return;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 667.49 Td (      }) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 656.89 Td (      final putModel = UserUpdate\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 646.29 Td (        name: _nameCtl.text,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 635.69 Td (        job: _jobCtl.text,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 625.09 Td (      \);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 614.49 Td (      UserUpdate? res =) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 603.89 Td (          await _dataService.putUser\('3', putModel\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 593.29 Td (      setState\(\(\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 582.69 Td (        _result = res.toString\(\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 572.09 Td (        usUpdate = res;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 561.49 Td (        usCreate = null;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 550.89 Td (      }\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 540.29 Td (      _nameCtl.clear\(\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 529.69 Td (      _jobCtl.clear\(\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 519.09 Td (    },) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 508.49 Td (    child: const Text\('PUT'\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 497.89 Td (  \),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 487.29 Td (\),) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 459.89 Td (Cara kerja: Saat tombol PUT ditekan, aplikasi memvalidasi kedua TextField terlebih dahulu. Jika sudah terisi,) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 445.68 Td (aplikasi membentuk objek putModel lalu memanggil _dataService.putUser\('3', putModel\). Setelah respons diterima,) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 431.47 Td (setState\(\) memperbarui teks _result menggunakan res.toString\(\), menyimpan objek ke variabel usUpdate, dan) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 417.26 Td (mengatur usCreate = null agar hanya kartu hasil PUT yang tampil, lalu mengosongkan TextField.) Tj ET Q
+q 0.060 0.090 0.160 rg BT /F2 10.20 Tf 46.00 390.85 Td (4.4b Tombol Reset dan Method hasilCard\(\) pada lib/home_page.dart) Tj ET Q
+q
+0.80 w
+0.070 0.100 0.170 rg
+0.200 0.260 0.340 RG
+46.00 93.25 503.28 291.60 re B
+Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 368.85 Td (ElevatedButton\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 358.25 Td (  onPressed: \(\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 347.65 Td (    setState\(\(\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 337.05 Td (      _result = '-';) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 326.45 Td (      _users.clear\(\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 315.85 Td (      usCreate = null;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 305.25 Td (      usUpdate = null;) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 294.65 Td (    }\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 284.05 Td (  },) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 273.45 Td (  child: const Text\('Reset'\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 262.85 Td (\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 252.25 Td () Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 241.65 Td (Widget hasilCard\(BuildContext context\) {) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 231.05 Td (  return Column\(children: [) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 220.45 Td (    if \(usCreate != null\)) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 209.85 Td (      UserCard\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 199.25 Td (        usrCreate: usCreate!,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 188.65 Td (      \)) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 178.05 Td (    else if \(usUpdate != null\)) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 167.45 Td (      UserUpdateCard\() Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 156.85 Td (        usrUpdate: usUpdate!,) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 146.25 Td (      \)) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 135.65 Td (    else) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 125.05 Td (      const Text\('no data'\),) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 114.45 Td (  ]\);) Tj ET Q
+q 0.950 0.970 0.990 rg BT /F4 8.00 Tf 54.00 103.85 Td (}) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 76.45 Td (Cara kerja: Method hasilCard\(\) memilih satu widget yang sesuai berdasarkan kondisi terkini: menampilkan) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 62.24 Td (UserCard biru apabila usCreate tidak null, menampilkan UserUpdateCard oranye apabila usUpdate tidak null, atau) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 48.03 Td (menampilkan Text\('no data'\) apabila keduanya bernilai null.) Tj ET Q
+q 0.80 0.84 0.88 RG 0.5 w 46.00 36.00 m 549.28 36.00 l S 0.42 0.47 0.53 rg BT /F1 8.20 Tf 46.00 26.00 Td (Penjelasan Challenge Praktikum 11 - Alif Satria Raghib \(714240005\)) Tj ET BT /F1 8.20 Tf 486.85 26.00 Td (Halaman 6 dari 7) Tj ET Q
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 5320 >>
+stream
+q
+0.80 w
+0.030 0.570 0.700 rg
+46.00 777.89 3.50 16.00 re f
+Q
+q 0.050 0.450 0.560 rg BT /F2 11.50 Tf 56.00 781.39 Td (5. Penjelasan Alur Tombol Reset) Tj ET Q
+q
+0.90 w
+1.000 0.970 0.930 rg
+0.980 0.720 0.450 RG
+46.00 687.89 503.28 84.00 re B
+Q
+q 0.600 0.200 0.070 rg BT /F2 9.30 Tf 56.00 756.89 Td (Diagram Alur Perubahan State Saat Tombol Reset Ditekan:) Tj ET Q
+q
+0.70 w
+1.000 1.000 1.000 rg
+0.980 0.780 0.550 RG
+56.00 696.89 114.82 52.00 re B
+Q
+q 0.760 0.250 0.050 rg BT /F2 8.30 Tf 62.00 736.89 Td (1. Sebelum Reset) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 62.00 724.89 Td (usCreate != null) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 62.00 714.69 Td (atau usUpdate != null) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 62.00 704.49 Td (\(Kartu tampil di UI\)) Tj ET Q
+q
+0.70 w
+1.000 1.000 1.000 rg
+0.980 0.780 0.550 RG
+178.82 696.89 114.82 52.00 re B
+Q
+q 0.760 0.250 0.050 rg BT /F2 8.30 Tf 184.82 736.89 Td (2. Klik Reset) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 184.82 724.89 Td (setState\(\) mengatur) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 184.82 714.69 Td (usCreate = null &) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 184.82 704.49 Td (usUpdate = null) Tj ET Q
+q
+0.70 w
+1.000 1.000 1.000 rg
+0.980 0.780 0.550 RG
+301.64 696.89 114.82 52.00 re B
+Q
+q 0.760 0.250 0.050 rg BT /F2 8.30 Tf 307.64 736.89 Td (3. Rebuild Widget) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 307.64 724.89 Td (Flutter memanggil) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 307.64 714.69 Td (ulang build\(\) dan) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 307.64 704.49 Td (hasilCard\(context\)) Tj ET Q
+q
+0.70 w
+1.000 1.000 1.000 rg
+0.980 0.780 0.550 RG
+424.46 696.89 114.82 52.00 re B
+Q
+q 0.760 0.250 0.050 rg BT /F2 8.30 Tf 430.46 736.89 Td (4. Hasil Akhir) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 430.46 724.89 Td (Masuk cabang else) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 430.46 714.69 Td (-> merender widget) Tj ET Q
+q 0.150 0.200 0.280 rg BT /F1 7.80 Tf 430.46 704.49 Td (Text\('no data'\)) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 668.09 Td (Alur lengkap bagaimana kartu biru hasil POST maupun kartu oranye hasil PUT hilang dan kembali menampilkan) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.80 Tf 46.00 653.88 Td (teks 'no data' setelah tombol Reset ditekan bekerja melalui empat tahap berikut:) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 632.87 Td (1.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 632.87 Td (Kondisi Saat Kartu Tampil:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 184.68 632.87 Td ( Ketika pengguna selesai melakukan operasi POST, variabel usCreate berisi objek) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 618.95 Td (UserCreate \(tidak null\) sehingga hasilCard\(\) menampilkan UserCard berwarna biru. Sebaliknya setelah operasi) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 605.03 Td (PUT, variabel usUpdate berisi objek UserUpdate \(tidak null\) sehingga hasilCard\(\) menampilkan UserUpdateCard) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 591.11 Td (berwarna oranye.) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 572.69 Td (2.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 572.69 Td (Eksekusi setState\(\) pada Tombol Reset:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 244.44 572.69 Td ( Begitu tombol Reset ditekan, callback onPressed memanggil setState\(\)) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 558.77 Td (yang menjalankan empat perubahan sekaligus: mengatur _result = '-', mengosongkan daftar pengguna dengan) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 544.85 Td (_users.clear\(\), mengubah usCreate = null, dan mengubah usUpdate = null.) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 526.43 Td (3.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 526.43 Td (Proses Rebuild Antarmuka:) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 187.89 526.43 Td ( Pemanggilan setState\(\) memberi tahu framework Flutter bahwa state pada) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 512.51 Td (_HomePageState telah berubah. Flutter kemudian menjadwalkan pemanggilan ulang method build\(\), termasuk) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 498.59 Td (mengeksekusi ulang pemanggilan widget hasilCard\(context\).) Tj ET Q
+q 0.050 0.450 0.560 rg BT /F2 9.60 Tf 48.00 480.17 Td (4.) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F2 9.60 Tf 62.00 480.17 Td (Kembali Menampilkan 'no data':) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 207.40 480.17 Td ( Saat hasilCard\(\) dievaluasi ulang, pengecekan pertama if \(usCreate != null\)) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 466.25 Td (bernilai false dan pengecekan kedua else if \(usUpdate != null\) juga bernilai false karena kedua variabel sudah) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 452.33 Td (bernilai null. Alur program otomatis masuk ke blok else yang merender const Text\('no data'\), sehingga kartu yang) Tj ET Q
+q 0.120 0.160 0.230 rg BT /F1 9.60 Tf 62.00 438.41 Td (sebelumnya tampil hilang dari layar dan kembali ke kondisi awal.) Tj ET Q
+q 0.80 0.84 0.88 RG 0.5 w 46.00 36.00 m 549.28 36.00 l S 0.42 0.47 0.53 rg BT /F1 8.20 Tf 46.00 26.00 Td (Penjelasan Challenge Praktikum 11 - Alif Satria Raghib \(714240005\)) Tj ET BT /F1 8.20 Tf 486.85 26.00 Td (Halaman 7 dari 7) Tj ET Q
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000319 00000 n 
+0000000414 00000 n 
+0000000514 00000 n 
+0000000613 00000 n 
+0000010843 00000 n 
+0000011015 00000 n 
+0000016255 00000 n 
+0000016428 00000 n 
+0000020729 00000 n 
+0000020903 00000 n 
+0000027148 00000 n 
+0000027322 00000 n 
+0000032110 00000 n 
+0000032284 00000 n 
+0000038695 00000 n 
+0000038869 00000 n 
+0000044242 00000 n 
+0000044416 00000 n 
+trailer
+<< /Size 22 /Root 21 0 R >>
+startxref
+44466
+%%EOF

@@ -63,3 +63,36 @@ class UserCreate {
     return 'User={id=$id, name=$name, job=$job, createdAt=$createdAt}';
   }
 }
+
+class UserUpdate {
+  String name;
+  String job;
+  String? updatedAt;
+
+  UserUpdate({
+    required this.name,
+    required this.job,
+    this.updatedAt,
+  });
+
+  Map<String, dynamic> toMap() {
+    return {'name': name, 'job': job};
+  }
+
+  factory UserUpdate.fromJson(Map<String, dynamic> data) {
+    tz.initializeTimeZones();
+    final jakartaTimeZone = tz.getLocation('Asia/Jakarta');
+    final nowInJakarta = tz.TZDateTime.now(jakartaTimeZone);
+    final result = DateFormat.yMd().add_jm().format(nowInJakarta);
+    return UserUpdate(
+      name: data['name'],
+      job: data['job'],
+      updatedAt: result,
+    );
+  }
+
+  @override
+  String toString() {
+    return 'User={name=$name, job=$job, updatedAt=$updatedAt}';
+  }
+}
